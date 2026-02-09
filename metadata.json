@@ -1,0 +1,5 @@
+{
+  "name": "Chatbot Cantina",
+  "description": "Um sistema de gestão de contas de alunos para cantinas escolares, focado em agilidade no PDV e uso em dispositivos móveis, com integração Supabase e preparado para deploy na Vercel.",
+  "requestFramePermissions": []
+}
